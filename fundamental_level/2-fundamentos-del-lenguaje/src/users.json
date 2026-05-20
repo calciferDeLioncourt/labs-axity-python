@@ -1,0 +1,7 @@
+[
+    {"nombre": "Alberto", "edad": 20, "activo": true},
+    {"nombre": "Eduardo", "edad": 15, "activo": false},
+    {"nombre": "María", "edad": 30, "activo": true},
+    {"nombre": "Lucía", "edad": 25, "activo": false},
+    {"nombre": "Carlos", "edad": 12, "activo": true}
+]

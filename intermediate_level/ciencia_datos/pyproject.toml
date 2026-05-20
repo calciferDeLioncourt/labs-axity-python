@@ -1,0 +1,39 @@
+[project]
+name = "ciencia-datos"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "calciferDeLioncourt",email = "62509211+calciferDeLioncourt@users.noreply.github.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pandas (>=3.0.3,<4.0.0)",
+    "scikit-learn (>=1.8.0,<2.0.0)",
+    "joblib (>=1.5.3,<2.0.0)",
+    "numpy (>=2.4.4,<3.0.0)",
+    "polars (>=1.40.1,<2.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "ciencia_datos", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "mypy (>=2.1.0,<3.0.0)",
+    "black (>=26.3.1,<27.0.0)",
+    "isort (>=8.0.1,<9.0.0)",
+    "ruff (>=0.15.12,<0.16.0)",
+    "pre-commit (>=4.6.0,<5.0.0)"
+]
+
+[tool.black]
+line-length = 79
+
+[tool.isort]
+profile = "black"
+line_length = 79

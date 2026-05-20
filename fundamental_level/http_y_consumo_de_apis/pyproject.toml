@@ -1,0 +1,28 @@
+[project]
+name = "http-y-consumo-de-apis"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "calciferDeLioncourt",email = "62509211+calciferDeLioncourt@users.noreply.github.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "httpx[http2] (>=0.28.1,<0.29.0)"
+]
+
+[tool.poetry]
+packages = [{include = "http_y_consumo_de_apis", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "mypy (>=2.0.0,<3.0.0)",
+    "black (>=26.3.1,<27.0.0)",
+    "isort (>=8.0.1,<9.0.0)",
+    "ruff (>=0.15.12,<0.16.0)",
+    "pre-commit (>=4.6.0,<5.0.0)"
+]

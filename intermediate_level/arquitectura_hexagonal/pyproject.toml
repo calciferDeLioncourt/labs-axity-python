@@ -1,0 +1,37 @@
+[project]
+name = "arquitectura-hexagonal"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "calciferDeLioncourt",email = "62509211+calciferDeLioncourt@users.noreply.github.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi (>=0.136.1,<0.137.0)",
+    "uvicorn (>=0.46.0,<0.47.0)",
+    "pytest (>=9.0.3,<10.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "arquitectura_hexagonal", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "mypy (>=2.1.0,<3.0.0)",
+    "black (>=26.3.1,<27.0.0)",
+    "isort (>=8.0.1,<9.0.0)",
+    "ruff (>=0.15.12,<0.16.0)",
+    "pre-commit (>=4.6.0,<5.0.0)"
+]
+
+[tool.black]
+line-length = 79
+
+[tool.isort]
+profile = "black"
+line_length = 79

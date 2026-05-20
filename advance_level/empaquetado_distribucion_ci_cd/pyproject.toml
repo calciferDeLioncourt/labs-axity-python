@@ -1,0 +1,18 @@
+[project]
+name = "empaquetado-distribucion-ci-cd"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "calciferDeLioncourt",email = "62509211+calciferDeLioncourt@users.noreply.github.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+]
+
+[tool.poetry]
+packages = [{include = "empaquetado_distribucion_ci_cd", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

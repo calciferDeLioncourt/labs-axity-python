@@ -1,0 +1,28 @@
+[project]
+name = "tipado-estatico-opcional-y-calidad"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "calciferDeLioncourt",email = "62509211+calciferDeLioncourt@users.noreply.github.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pydantic (>=2.13.4,<3.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "tipado_estatico_opcional_y_calidad", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "black (>=26.3.1,<27.0.0)",
+    "isort (>=8.0.1,<9.0.0)",
+    "ruff (>=0.15.12,<0.16.0)",
+    "pre-commit (>=4.6.0,<5.0.0)",
+    "mypy (>=2.0.0,<3.0.0)"
+]
